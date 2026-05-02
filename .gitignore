@@ -1,0 +1,8 @@
+backend/build/
+backend/outputs/
+frontend/node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
